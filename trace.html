@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="一品一源+一码融文 — 全流程农产品溯源系统，扫码即可查验种植、采摘、加工、物流全生命周期信息">
+<title>一品一源+一码融文 · 全流程溯源系统 — 云上新农人</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="scroll-progress"></div>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-logo">
+      <svg class="logo-icon" viewBox="0 0 40 40"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#2E7D32"/><stop offset="100%" stop-color="#1976D2"/></linearGradient></defs><rect x="4" y="4" width="32" height="32" rx="8" fill="url(#lg)" opacity="0.15"/><path d="M12 22 L18 14 L24 18 L30 10" stroke="url(#lg)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="22" r="3" fill="#2E7D32"/><circle cx="18" cy="14" r="3" fill="#1976D2"/><circle cx="24" cy="18" r="3" fill="#F57C00"/><circle cx="30" cy="10" r="3" fill="#D32F2F"/></svg>
+      <span>云上新农人</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">首页</a></li>
+      <li><a href="index.html#solutions">解决方案</a></li>
+      <li><a href="index.html#case">典型案例</a></li>
+      <li><a href="trace.html" class="active">溯源系统</a></li>
+      <li><a href="index.html#contact">合作联系</a></li>
+      <li><a href="trace.html" class="nav-cta">溯源查询</a></li>
+    </ul>
+    <button class="menu-toggle" onclick="toggleMenu()" aria-label="菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ==================== 1. Trace Query Hero ==================== -->
+<section class="trace-hero" id="traceQuery">
+  <div class="container" style="display:flex;flex-direction:column;align-items:center;">
+    <div class="trace-query-box reveal">
+      <div class="trace-qr-icon">📱</div>
+      <h2>"一品一源+一码融文"全流程溯源</h2>
+      <p class="subtitle">扫描产品二维码或输入溯源码，即刻查验农产品从种植到餐桌的完整旅程</p>
+      <form onsubmit="handleTraceQuery(event)">
+        <div class="trace-input-group">
+          <input type="text" placeholder="请输入16位溯源码，如：SN2024BJ00001001" maxlength="20">
+          <button type="submit" class="btn btn-secondary">🔍 立即溯源</button>
+        </div>
+      </form>
+      <p style="font-size:13px;color:var(--text-lighter);">演示溯源码：SN2024BJ00001001（输入后即可查看模拟溯源结果）</p>
+    </div>
+
+    <!-- How to use -->
+    <div class="trace-steps reveal">
+      <div class="trace-step-item">
+        <div class="step-num">1</div>
+        <p>扫描产品包装上的溯源码，或手动输入</p>
+      </div>
+      <div class="trace-step-item">
+        <div class="step-num">2</div>
+        <p>系统自动匹配产品全生命周期档案</p>
+      </div>
+      <div class="trace-step-item">
+        <div class="step-num">3</div>
+        <p>查看种植、采摘、加工、物流、文旅信息</p>
+      </div>
+      <div class="trace-step-item">
+        <div class="step-num">4</div>
+        <p>下载溯源报告，了解产地文化，预约体验</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 2. Trace Results ==================== -->
+<section class="trace-results" id="traceResults">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag green">溯源结果</span>
+      <h2>产品全生命周期档案</h2>
+      <p>溯源码：<strong class="trace-code-display">SN2024BJ00001001</strong> | 产品：陕西汉阴猕猴桃（翠香）</p>
+    </div>
+
+    <div class="trace-timeline">
+
+      <!-- Planting Info -->
+      <div class="trace-info-card reveal">
+        <div class="card-header">
+          <span class="icon">🌱</span>
+          <div>
+            <h3>种植信息</h3>
+            <p style="margin:0;font-size:13px;color:var(--text-lighter);">溯源链环节 1/5</p>
+          </div>
+        </div>
+        <div class="trace-info-grid">
+          <div class="trace-info-item"><div class="key">品种</div><div class="val">翠香猕猴桃</div></div>
+          <div class="trace-info-item"><div class="key">种植地块</div><div class="val">安康市汉阴县花果村3组A区</div></div>
+          <div class="trace-info-item"><div class="key">种植周期</div><div class="val">2024年3月 - 2024年9月（180天）</div></div>
+          <div class="trace-info-item"><div class="key">土壤类型</div><div class="val">秦岭北麓黄棕壤，pH 6.5-7.0</div></div>
+          <div class="trace-info-item"><div class="key">施肥记录</div><div class="val">有机肥（羊粪发酵），3月基肥+6月追肥</div></div>
+          <div class="trace-info-item"><div class="key">病虫害防治</div><div class="val">生物防治为主（诱虫灯+天敌昆虫），化学农药零使用</div></div>
+          <div class="trace-info-item" style="grid-column:1/-1;">
+            <div class="key">农残检测报告</div>
+            <div class="val" style="display:flex;align-items:center;gap:8px;">
+              <span class="trace-report-badge">✓ 农残检测合格</span>
+              <span style="font-size:12px;color:var(--text-lighter);">检测机构：陕西省农产品质量安全检测中心 | 报告编号：SNNC2024-08921 | 检测日期：2024-09-15</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Harvest Info -->
+      <div class="trace-info-card card-harvest reveal reveal-delay-1">
+        <div class="card-header">
+          <span class="icon">🧺</span>
+          <div>
+            <h3>采摘信息</h3>
+            <p style="margin:0;font-size:13px;color:var(--text-lighter);">溯源链环节 2/5</p>
+          </div>
+        </div>
+        <div class="trace-info-grid">
+          <div class="trace-info-item"><div class="key">采摘时间</div><div class="val">2024年10月8日 06:00-11:00</div></div>
+          <div class="trace-info-item"><div class="key">采摘人员</div><div class="val">张波及花果村农户6人</div></div>
+          <div class="trace-info-item"><div class="key">采摘标准</div><div class="val">可溶性固形物≥6.5%，果重≥80g</div></div>
+          <div class="trace-info-item"><div class="key">质检结果</div><div class="val" style="color:var(--green);">✓ 合格（一级果率92%）</div></div>
+          <div class="trace-info-item"><div class="key">质检员</div><div class="val">李师傅（质检编号：QC-0037）</div></div>
+          <div class="trace-info-item"><div class="key">采摘天气</div><div class="val">晴，气温18-24℃，湿度65%</div></div>
+        </div>
+      </div>
+
+      <!-- Processing Info -->
+      <div class="trace-info-card card-process reveal reveal-delay-2">
+        <div class="card-header">
+          <span class="icon">📦</span>
+          <div>
+            <h3>加工信息</h3>
+            <p style="margin:0;font-size:13px;color:var(--text-lighter);">溯源链环节 3/5</p>
+          </div>
+        </div>
+        <div class="trace-info-grid">
+          <div class="trace-info-item"><div class="key">加工时间</div><div class="val">2024年10月8日 14:00-18:00</div></div>
+          <div class="trace-info-item"><div class="key">加工工艺</div><div class="val">预冷 → 分级 → 包装 → 贴码</div></div>
+          <div class="trace-info-item"><div class="key">预冷温度</div><div class="val">0-2℃ 差压预冷，处理时间4小时</div></div>
+          <div class="trace-info-item"><div class="key">包装规格</div><div class="val">5kg精品礼盒装（单层珍珠棉托盘）</div></div>
+          <div class="trace-info-item"><div class="key">加工人员</div><div class="val">花果村分拣中心工作组（6人）</div></div>
+          <div class="trace-info-item"><div class="key">溯源码关联</div><div class="val" style="color:var(--blue);">SN2024BJ00001001 ✓ 已激活</div></div>
+        </div>
+      </div>
+
+      <!-- Logistics Info -->
+      <div class="trace-info-card card-logistics reveal reveal-delay-3">
+        <div class="card-header">
+          <span class="icon">🚛</span>
+          <div>
+            <h3>物流信息</h3>
+            <p style="margin:0;font-size:13px;color:var(--text-lighter);">溯源链环节 4/5</p>
+          </div>
+        </div>
+        <div class="trace-info-grid">
+          <div class="trace-info-item"><div class="key">仓储温度</div><div class="val">0-2℃ 恒温冷藏</div></div>
+          <div class="trace-info-item"><div class="key">仓储湿度</div><div class="val">90%-95% RH</div></div>
+          <div class="trace-info-item"><div class="key">物流单号</div><div class="val">SF1234567890（顺丰冷运）</div></div>
+          <div class="trace-info-item"><div class="key">预计到达</div><div class="val" style="color:var(--earth);">2024年10月11日 16:00前</div></div>
+        </div>
+        <div style="margin-top:16px;">
+          <p style="font-size:13px;font-weight:600;margin-bottom:8px;">📍 运输轨迹</p>
+          <div class="logistics-track">
+            <div class="track-point origin">🏭 汉阴县枢纽</div>
+            <div class="track-line active"></div>
+            <div class="track-point transit">🚛 西安中转</div>
+            <div class="track-line active"></div>
+            <div class="track-point transit">✈️ 航空干线</div>
+            <div class="track-line"></div>
+            <div class="track-point dest">📍 北京集散</div>
+          </div>
+          <p style="font-size:12px;color:var(--text-lighter);margin-top:8px;">全程温控记录 <span style="color:var(--green);">正常</span> | 当前温度：1.8℃ | 已行驶里程：1,286km</p>
+        </div>
+      </div>
+
+      <!-- Cultural Tourism Info -->
+      <div class="trace-info-card card-tourism reveal reveal-delay-4">
+        <div class="card-header">
+          <span class="icon">🏞️</span>
+          <div>
+            <h3>文旅信息</h3>
+            <p style="margin:0;font-size:13px;color:var(--text-lighter);">溯源链环节 5/5</p>
+          </div>
+        </div>
+        <div class="trace-info-grid">
+          <div class="trace-info-item" style="grid-column:1/-1;">
+            <div class="key">产地介绍</div>
+            <div class="val">安康市汉阴县花果村，地处秦巴山区腹地，北纬32°黄金猕猴桃种植带，海拔600-800米，昼夜温差大，光照充足，是陕西省优质猕猴桃核心产区之一。花果村因"春来百花香、秋至果满园"而得名。</div>
+          </div>
+          <div class="trace-info-item"><div class="key">非遗文化</div><div class="val">汉阴皮影戏（省级非遗）、花果村剪纸、陕南民歌</div></div>
+          <div class="trace-info-item"><div class="key">旅游线路</div><div class="val">秦岭生态游：花果村果园 → 汉阴古城 → 凤堰古梯田</div></div>
+        </div>
+        <div style="margin-top:16px;text-align:center;">
+          <a href="#" class="btn btn-earth" style="justify-content:center;" onclick="alert('预约功能开发中，敬请期待！');return false;">
+            🍑 预约"果园采摘+非遗体验"
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 3. System Advantages ==================== -->
+<section class="section" id="advantages">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag blue">系统优势</span>
+      <h2>为什么选择"一品一源+一码融文"</h2>
+      <p>不止于溯源 — 我们重构了消费者与农产品之间的信任连接</p>
+    </div>
+    <div class="grid-4">
+      <div class="card reveal reveal-delay-1" style="text-align:center;">
+        <div class="card-icon blue" style="margin:0 auto 20px;">🔍</div>
+        <h3>全程可追溯</h3>
+        <p>从种植地块到餐桌的每一个环节均有记录和验证，真实不可篡改，消费者扫码即可查看完整生产档案。</p>
+      </div>
+      <div class="card reveal reveal-delay-2" style="text-align:center;">
+        <div class="card-icon green" style="margin:0 auto 20px;">✅</div>
+        <h3>品质有保障</h3>
+        <p>第三方农残检测报告在线可查，采摘加工全程标准化操作，每批产品都有独立的质量档案。</p>
+      </div>
+      <div class="card reveal reveal-delay-3" style="text-align:center;">
+        <div class="card-icon earth" style="margin:0 auto 20px;">🎨</div>
+        <h3>文化可感知</h3>
+        <p>溯源码不仅是数字ID，更是陕西非遗文化的载体——皮影、剪纸、秦岭山水融入码面设计。</p>
+      </div>
+      <div class="card reveal reveal-delay-4" style="text-align:center;">
+        <div class="card-icon blue" style="margin:0 auto 20px;">📊</div>
+        <h3>数据可分析</h3>
+        <p>为农户和政府提供产销大数据分析，预测市场需求，优化种植结构，实现数据驱动的智慧农业。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>云上新农人</h4>
+        <p>数商兴农·全流程溯源赋能平台<br>聚焦陕西小农户直播电商困境<br>以数字化技术助力乡村振兴</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">平台首页</a></li>
+          <li><a href="trace.html">溯源系统</a></li>
+          <li><a href="index.html#solutions">解决方案</a></li>
+          <li><a href="index.html#case">典型案例</a></li>
+          <li><a href="index.html#contact">合作联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul class="footer-links">
+          <li>📍 西安市碑林区雁塔路13号</li>
+          <li>📧 yunshangxinnongren@xauat.edu.cn</li>
+          <li>📞 029-8220XXXX</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; <span id="currentYear">2026</span> 数商兴农·云上新农人平台 · 西安建筑科技大学大学生助农创新团队
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
